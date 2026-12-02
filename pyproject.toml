@@ -1,0 +1,15 @@
+[project]
+name = "stringart"
+version = "0.1.0"
+description = "Turn a photo into a string-art peg sequence and preview"
+requires-python = ">=3.11"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["stringart"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

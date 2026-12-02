@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+outputs/
+# keep personal photos out of the repo
+photos/
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[hH][eE][iI][cC]
+*.[pP][nN][gG]
+*.[wW][eE][bB][pP]
+!docs/*.png
